@@ -361,6 +361,7 @@ const smUrls = [
   // Hand-written articles (not generated — keep in sync by hand).
   ...["farrier-new-client-checklist", "farrier-record-keeping", "raising-your-farrier-rates"]
     .map((slug) => ({ loc: `${SITE}/${slug}/`, pri: "0.7" })),
+  { loc: `${SITE}/pricing/`, pri: "0.6" },
   { loc: `${SITE}/support/`, pri: "0.4" },
   { loc: `${SITE}/delete-account/`, pri: "0.2" },
   { loc: `${SITE}/privacy/`, pri: "0.3" },

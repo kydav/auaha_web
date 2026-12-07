@@ -1,0 +1,32 @@
+# Shoein'
+
+> Shoein' is a client and horse management app for farriers, on iPhone and Android. It keeps a farrier's clients, horses, due dates, schedule, routes, visit history with hoof photos, invoices, earnings and mileage in one place, and it works with no signal. 14-day free trial with no card, then $6.99 a month or $49.99 a year. Made by Auaha App Development LLC (Utah, USA).
+
+## App
+
+- [Home](https://shoein.app/): features and how it works
+- [Pricing](https://shoein.app/pricing/): plans, trial and what happens after it
+- [Support](https://shoein.app/support/): FAQ and contact (hello@auaha.app)
+- [App Store](https://apps.apple.com/us/app/shoein/id6799500214)
+- [Google Play](https://play.google.com/store/apps/details?id=app.auaha.shoein)
+
+## Choosing a farrier app
+
+- [Best Farrier App: How to Choose](https://shoein.app/best-farrier-app/)
+- [Shoein' vs FarrierIQ](https://shoein.app/shoein-vs-farrieriq/)
+- [Best Farrier Client & Horse Management App](https://shoein.app/farrier-client-management-app/)
+- [Best Farrier App for Solo Farriers](https://shoein.app/best-farrier-app-for-solo-farriers/)
+
+## Farrier guides
+
+- [How Much Do Farriers Charge?](https://shoein.app/how-much-do-farriers-charge/)
+- [How Often Should a Horse Be Shod or Trimmed?](https://shoein.app/how-often-should-a-horse-be-shod-or-trimmed/)
+- [How to Start a Farrier Business](https://shoein.app/how-to-start-a-farrier-business/)
+- [Farrier Scheduling & Route Planning](https://shoein.app/farrier-scheduling-and-route-planning/)
+- [Know Your Numbers Before You Raise Your Rates](https://shoein.app/raising-your-farrier-rates/)
+- [Farrier Record-Keeping](https://shoein.app/farrier-record-keeping/)
+
+## Legal
+
+- [Privacy Policy](https://shoein.app/privacy/)
+- [Terms of Service](https://shoein.app/terms/)

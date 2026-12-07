@@ -47,9 +47,9 @@ export default {
     // ── Shoein' brand domain ────────────────────────────────────────────────
     // shoein.app serves the /shoein/* pages at its root. Shared assets
     // (icons, badges, favicons — anything with a file extension) come from the
-    // repo root as-is; sitemap.xml/robots.txt come from the /shoein/ tree.
+    // repo root as-is; sitemap.xml/robots.txt/llms.txt come from the /shoein/ tree.
     if (host === "shoein.app" || host === "www.shoein.app") {
-      if (path === "/sitemap.xml" || path === "/robots.txt") {
+      if (path === "/sitemap.xml" || path === "/robots.txt" || path === "/llms.txt") {
         const u = new URL(url);
         u.pathname = "/shoein" + path;
         return env.ASSETS.fetch(new Request(u, request));

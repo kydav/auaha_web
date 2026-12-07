@@ -13,6 +13,27 @@
   <title>Shoein' — Client &amp; Horse Management for Farriers</title>
   <meta name="description"
     content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage — and it works with no signal. 14-day free trial." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shoein' — Client &amp; Horse Management for Farriers" />
+  <meta property="og:description" content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage. Works with no signal. 14-day free trial." />
+  <meta property="og:url" content="https://shoein.app/" />
+  <meta property="og:site_name" content="Shoein'" />
+  <meta property="og:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Shoein' — Client &amp; Horse Management for Farriers" />
+  <meta name="twitter:description" content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage. Works with no signal. 14-day free trial." />
+  <meta name="twitter:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "What happens after the 14-day trial?", "acceptedAnswer": {"@type": "Answer", "text": "If you don't subscribe, Shoein' goes read-only: every client, horse, visit and invoice stays there for you to look up, and nothing is deleted. Subscribe any time ($6.99 a month or $49.99 a year) to add and edit again."}},
+      {"@type": "Question", "name": "Does it work without signal at the barn?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can log visits, take hoof photos and look up your book with no service, and it all syncs when you're back in range."}},
+      {"@type": "Question", "name": "Is my client book private?", "acceptedAnswer": {"@type": "Answer", "text": "Your clients and horses are visible only to you, under your own account. We never sell them or share them for advertising, there are no ads, and you can export your book or delete your account any time."}}
+    ]
+  }
+  </script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -105,6 +126,22 @@
     }
     .download-card h2 { margin-bottom: 0.75rem; }
     .download-card p { color: var(--muted); margin: 0 auto 2rem; max-width: 420px; }
+    .price-note { font-size: 0.9rem; color: var(--accent2); margin: -1rem auto 1.75rem; }
+    .price-note a { color: var(--accent2); }
+    #faq { padding: 0 1.5rem 5rem; }
+    .faq-list { max-width: 720px; margin: 0 auto; display: grid; gap: 0.85rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 0; }
+    .faq-item summary { cursor: pointer; padding: 1.1rem 1.4rem; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; color: var(--accent); font-weight: 800; }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-item p { color: var(--muted); padding: 0 1.4rem 1.2rem; font-size: 0.95rem; }
+    #guides { background: var(--surface); padding: 4rem 1.5rem; }
+    .guide-links { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem 2rem; max-width: 900px; margin: 0 auto; }
+    .guide-links a { color: var(--text); text-decoration: none; display: block; padding: 0.6rem 0; border-bottom: 1px solid var(--border); }
+    .guide-links a:hover { color: var(--accent); }
+    .guides-more { text-align: center; margin-top: 2rem; }
+    .guides-more a { color: var(--accent); text-decoration: none; font-weight: 600; }
     footer { border-top: 1px solid var(--border); padding: 2rem 1.5rem; text-align: center; color: var(--muted); font-size: 0.875rem; }
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
@@ -121,8 +158,9 @@
     <ul class="nav-links">
       <li><a href="#features">Features</a></li>
       <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="/pricing/">Pricing</a></li>
+      <li><a href="#guides">Guides</a></li>
       <li><a href="/support/">Support</a></li>
-      <li><a href="/privacy/">Privacy</a></li>
     </ul>
   </nav>
 
@@ -258,6 +296,7 @@
       <div class="download-card">
         <h2>Keep Your Book in Your Pocket</h2>
         <p>Shoein' is on the App Store and Google Play. Try everything free for 14 days, then $6.99 a month or $49.99 a year. Spend less time on paperwork and more time under horses.</p>
+        <p class="price-note">Save ~40% with annual ($49.99 vs $83.88). <a href="/pricing/">See pricing</a></p>
 
         <div class="store-buttons">
           <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" style="height:48px;width:auto;display:block" /></a>
@@ -267,10 +306,50 @@
     </div>
   </section>
 
+  <section id="faq">
+    <div class="container">
+      <p class="section-label">Questions</p>
+      <h2>Before You Download</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What happens after the 14-day trial?</summary>
+          <p>If you don't subscribe, Shoein' goes read-only: every client, horse, visit and invoice stays there for you to look up, and nothing is deleted. Subscribe any time ($6.99 a month or $49.99 a year) to add and edit again.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does it work without signal at the barn?</summary>
+          <p>Yes. You can log visits, take hoof photos and look up your book with no service, and it all syncs when you're back in range.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my client book private?</summary>
+          <p>Your clients and horses are visible only to you, under your own account. We never sell them or share them for advertising, there are no ads, and you can export your book or delete your account any time.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="container">
+      <p class="section-label">Farrier Guides</p>
+      <h2>Run a Better Farrier Business</h2>
+      <p class="section-sub">Free, practical guides on pricing, scheduling, record-keeping and the trade.</p>
+      <ul class="guide-links">
+        <li><a href="/how-much-do-farriers-charge/">How Much Do Farriers Charge?</a></li>
+        <li><a href="/how-often-should-a-horse-be-shod-or-trimmed/">How Often Should a Horse Be Shod or Trimmed?</a></li>
+        <li><a href="/how-to-start-a-farrier-business/">How to Start a Farrier Business</a></li>
+        <li><a href="/farrier-scheduling-and-route-planning/">Farrier Scheduling &amp; Route Planning</a></li>
+        <li><a href="/raising-your-farrier-rates/">Know Your Numbers Before You Raise Your Rates</a></li>
+        <li><a href="/farrier-record-keeping/">Record-Keeping That Protects Your Profit</a></li>
+        <li><a href="/best-farrier-app/">Best Farrier App: How to Choose</a></li>
+        <li><a href="/shoein-vs-farrieriq/">Shoein' vs FarrierIQ</a></li>
+      </ul>
+    </div>
+  </section>
+
   <footer>
     <p>
       &copy; 2026 Auaha App Development LLC &nbsp;·&nbsp;
       <a href="https://auaha.app/">Auaha.app</a> &nbsp;·&nbsp;
+      <a href="/pricing/">Pricing</a> &nbsp;·&nbsp;
       <a href="/support/">Support</a> &nbsp;·&nbsp;
       <a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp;
       <a href="/terms/">Terms of Service</a> &nbsp;·&nbsp;

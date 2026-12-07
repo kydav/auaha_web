@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="/icons/shoein-favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/shoein-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/icons/shoein-favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/shoein-apple-touch.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6799500214" />
+  <title>Pricing — Shoein' Farrier App</title>
+  <link rel="canonical" href="https://shoein.app/pricing/" />
+  <meta name="description" content="Shoein' pricing: 14 days free with no card, then $6.99 a month or $49.99 a year. Save about 40% with annual. Every feature is in both plans." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pricing — Shoein' Farrier App" />
+  <meta property="og:description" content="14 days free with no card, then $6.99 a month or $49.99 a year. Save about 40% with annual." />
+  <meta property="og:url" content="https://shoein.app/pricing/" />
+  <meta property="og:site_name" content="Shoein'" />
+  <meta property="og:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pricing — Shoein' Farrier App" />
+  <meta name="twitter:description" content="14 days free with no card, then $6.99 a month or $49.99 a year. Save about 40% with annual." />
+  <meta name="twitter:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Shoein'",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "iOS, Android",
+    "url": "https://shoein.app/",
+    "offers": [
+      {"@type": "Offer", "name": "Monthly", "price": "6.99", "priceCurrency": "USD"},
+      {"@type": "Offer", "name": "Annual", "price": "49.99", "priceCurrency": "USD"}
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #1a1613; --surface: #221c17; --card: #2a231c;
+      --accent: #e08521; --accent2: #fbbf24; --text: #f7f4ef; --muted: #b9ab98; --border: #3a3129;
+    }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; border-bottom: 1px solid var(--border); background: rgba(26,22,19,0.9); }
+    .logo { font-size: 1.3rem; font-weight: 700; color: var(--text); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 1.25rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    main { max-width: 860px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; text-align: center; }
+    .chip { display: inline-block; background: rgba(224,133,33,0.12); color: var(--accent); border: 1px solid rgba(224,133,33,0.28); border-radius: 99px; padding: 0.25rem 0.9rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 1rem; }
+    h1 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.75rem; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; max-width: 560px; margin: 0 auto 3rem; }
+    .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; text-align: left; }
+    .plan { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; position: relative; }
+    .plan.best { border-color: var(--accent); box-shadow: 0 16px 40px rgba(224,133,33,0.15); }
+    .plan-tag { position: absolute; top: -0.8rem; right: 1.5rem; background: var(--accent); color: #1a1613; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; border-radius: 99px; padding: 0.2rem 0.8rem; }
+    .plan h2 { font-size: 1.1rem; font-weight: 700; color: var(--muted); margin-bottom: 0.5rem; }
+    .price { font-size: 2.6rem; font-weight: 800; letter-spacing: -1px; }
+    .price small { font-size: 1rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+    .plan-note { color: var(--muted); font-size: 0.92rem; margin-top: 0.5rem; }
+    .plan-note strong { color: var(--accent2); }
+    .anchor { color: var(--accent2); font-weight: 600; margin: 1.5rem 0 3rem; }
+    .includes { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; text-align: left; margin-bottom: 3rem; }
+    .includes h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem; }
+    .includes ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.5rem 1.5rem; }
+    .includes li { color: var(--muted); font-size: 0.95rem; }
+    .includes li::before { content: '✓ '; color: var(--accent); font-weight: 800; }
+    .faq { text-align: left; max-width: 680px; margin: 0 auto 3rem; }
+    .faq h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem; text-align: center; }
+    .faq h3 { font-size: 1rem; margin: 1.25rem 0 0.25rem; }
+    .faq p { color: var(--muted); font-size: 0.95rem; }
+    .store-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 1.5rem; text-align: center; color: var(--muted); font-size: 0.875rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/" class="logo">Shoein<span>'</span></a>
+    <div class="nav-links">
+      <a href="/">← Shoein'</a>
+      <a href="/support/">Support</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="chip">Pricing</div>
+    <h1>One Plan, Everything In It</h1>
+    <p class="subtitle">Try every feature free for 14 days, no card needed. Then pick monthly or annual. Both plans include everything.</p>
+
+    <div class="plans">
+      <div class="plan">
+        <h2>Monthly</h2>
+        <div class="price">$6.99 <small>/ month</small></div>
+        <p class="plan-note">$83.88 over a year. Cancel any time.</p>
+      </div>
+      <div class="plan best">
+        <span class="plan-tag">Best value</span>
+        <h2>Annual</h2>
+        <div class="price">$49.99 <small>/ year</small></div>
+        <p class="plan-note"><strong>Save ~40% with annual ($49.99 vs $83.88).</strong> About $4.17 a month.</p>
+      </div>
+    </div>
+    <p class="anchor">Less than one set of shoes pays for the whole year.</p>
+
+    <div class="includes">
+      <h2>Both plans include</h2>
+      <ul>
+        <li>Unlimited clients and horses</li>
+        <li>Due reminders and due list</li>
+        <li>Calendar and scheduling</li>
+        <li>Route planning and client map</li>
+        <li>Visit log with hoof photos</li>
+        <li>PDF invoices with payment links</li>
+        <li>Earnings and who owes you</li>
+        <li>Mileage log for tax time</li>
+        <li>Ready-made texts</li>
+        <li>Works with no signal</li>
+        <li>No ads, ever</li>
+        <li>Export your book any time</li>
+      </ul>
+    </div>
+
+    <div class="faq">
+      <h2>Pricing Questions</h2>
+      <h3>Do I need a card to start the trial?</h3>
+      <p>No. Sign up with email, Google or Apple and you get 14 days of everything.</p>
+      <h3>What happens if I don't subscribe?</h3>
+      <p>Shoein' goes read-only. Every client, horse, visit and invoice stays there for you to look up, and nothing is deleted. Subscribe any time to add and edit again.</p>
+      <h3>How do I cancel?</h3>
+      <p>Subscriptions are billed through the App Store or Google Play, so you cancel in your phone's subscription settings like any other app.</p>
+    </div>
+
+    <div class="store-buttons">
+      <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" style="height:48px;width:auto;display:block" /></a>
+      <a href="https://play.google.com/store/apps/details?id=app.auaha.shoein" class="store-badge"><img src="/icons/google-play-badge.svg" alt="Get it on Google Play" style="height:48px;width:auto;display:block" /></a>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 Auaha App Development LLC &nbsp;·&nbsp;
+      <a href="https://auaha.app/">Auaha.app</a> &nbsp;·&nbsp;
+      <a href="/">Shoein'</a> &nbsp;·&nbsp;
+      <a href="/support/">Support</a> &nbsp;·&nbsp;
+      <a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="/terms/">Terms of Service</a>
+    </p>
+  </footer>
+</body>
+</html>
