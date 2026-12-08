@@ -68,6 +68,23 @@ export default {
       if (/\.[a-z0-9]+$/i.test(path)) {
         return env.ASSETS.fetch(request);
       }
+      // HeyCatch short links: one-character paths (/x, /f, …) 302 to the
+      // home page with UTM tags, keeping any query string. shoein.app has no
+      // real one-character routes.
+      const short = path.match(/^\/([a-z0-9])\/?$/);
+      if (short) {
+        const c = short[1];
+        const platforms = {
+          x: "x", f: "facebook", i: "instagram", r: "reddit", l: "linkedin",
+          t: "tiktok", y: "youtube", h: "threads", p: "pinterest",
+        };
+        const dest = new URL("/", url);
+        for (const [k, v] of url.searchParams) dest.searchParams.append(k, v);
+        if (platforms[c]) dest.searchParams.set("utm_source", platforms[c]);
+        dest.searchParams.set("utm_campaign", "heycatch");
+        dest.searchParams.set("utm_content", c);
+        return Response.redirect(dest.toString(), 302);
+      }
       // Enforce a trailing slash on page paths first, so Cloudflare's directory
       // redirect never fires on the internal /shoein/ path and leaks it.
       if (path !== "/" && !path.endsWith("/")) {

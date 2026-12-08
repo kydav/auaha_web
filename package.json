@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "pdfkit": "^0.19.1",
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.170.0"
   }
 }

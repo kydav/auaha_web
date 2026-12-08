@@ -276,6 +276,16 @@ function page(topic) {
 ${jsonLd(topic, url)}
   <style>${STYLE}
   </style>
+  <!-- HeyCatch analytics (pageviews and clicks are automatic) -->
+  <script type="module">
+    import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.5';
+    analytics.init({
+      projectKey: 'hck_pk_O7yKkKLI17VNKwlshCjbDQS013P7PgAP',
+      site: 'landing',
+      requestBatching: false,
+      install: { framework: 'web', agent: 'claude-code' },
+    });
+  </script>
 </head>
 
 <body>
