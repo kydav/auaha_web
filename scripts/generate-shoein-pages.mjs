@@ -66,7 +66,7 @@ const ORG = {
   logo: { "@type": "ImageObject", url: `${SITE}/icons/shoein-favicon-512.png`, width: 512, height: 512 },
   email: "hello@auaha.app",
   parentOrganization: { "@type": "Organization", name: "Auaha App Development LLC", url: "https://auaha.app/" },
-  sameAs: [SOURCES.appstore, SOURCES.play, "https://auaha.app/"],
+  sameAs: [SOURCES.appstore, SOURCES.play, "https://www.facebook.com/profile.php?id=61593432870096", "https://auaha.app/"],
 };
 const AUTHOR = {
   "@type": "Person",
@@ -313,6 +313,7 @@ ${main}
       &copy; 2026 Auaha App Development LLC &nbsp;·&nbsp;
       <a href="https://auaha.app/">Auaha.app</a> &nbsp;·&nbsp;
       <a href="/support/">Support</a> &nbsp;·&nbsp;
+      <a href="https://www.facebook.com/profile.php?id=61593432870096">Facebook</a> &nbsp;·&nbsp;
       <a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp;
       <a href="/terms/">Terms of Service</a>
     </p>
