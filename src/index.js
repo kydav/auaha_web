@@ -13,8 +13,47 @@ function makeR2Source(bucket, key) {
   };
 }
 
+// ── shoein.app response headers ─────────────────────────────────────────────
+// The enforced policy only blocks framing, plugins and <base> tricks, so it
+// can't break a script. The full policy is Report-Only: check the browser
+// console for violations, then move it to Content-Security-Policy.
+const SHOEIN_HEADERS = {
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Content-Security-Policy":
+    "frame-ancestors 'self'; base-uri 'self'; object-src 'none'",
+  "Content-Security-Policy-Report-Only":
+    "default-src 'self'; script-src 'self' 'unsafe-inline' https://esm.sh; " +
+    "style-src 'self' 'unsafe-inline'; img-src 'self' data:; " +
+    "connect-src 'self' https://esm.sh https://*.heycatch.ai; " +
+    "frame-ancestors 'self'; base-uri 'self'; object-src 'none'",
+};
+
+// Pages merged into another guide.
+const SHOEIN_MOVED = new Map([
+  ["/best-farrier-app-for-iphone", "/best-farrier-app/"],
+  ["/best-farrier-app-for-solo-farriers", "/best-farrier-app/"],
+]);
+
 export default {
   async fetch(request, env) {
+    const response = await handle(request, env);
+    const { hostname, protocol } = new URL(request.url);
+    if (hostname !== "shoein.app" && hostname !== "www.shoein.app") {
+      return response;
+    }
+    const out = new Response(response.body, response);
+    for (const [name, value] of Object.entries(SHOEIN_HEADERS)) {
+      if (name === "Strict-Transport-Security" && protocol !== "https:") continue;
+      out.headers.set(name, value);
+    }
+    return out;
+  },
+};
+
+async function handle(request, env) {
     const url = new URL(request.url);
 
     if (request.method === "OPTIONS") {
@@ -67,6 +106,10 @@ export default {
       }
       if (/\.[a-z0-9]+$/i.test(path)) {
         return env.ASSETS.fetch(request);
+      }
+      const moved = SHOEIN_MOVED.get(path.replace(/\/$/, ""));
+      if (moved) {
+        return Response.redirect("https://shoein.app" + moved + url.search, 301);
       }
       // HeyCatch short links: one-character paths (/x, /f, …) 302 to the
       // home page with UTM tags, keeping any query string. shoein.app has no
@@ -302,5 +345,4 @@ export default {
     }
 
     return env.ASSETS.fetch(request);
-  },
-};
+}

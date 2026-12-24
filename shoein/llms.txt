@@ -12,19 +12,35 @@
 
 ## Choosing a farrier app
 
-- [Best Farrier App: How to Choose](https://shoein.app/best-farrier-app/)
-- [Shoein' vs FarrierIQ](https://shoein.app/shoein-vs-farrieriq/)
-- [Best Farrier Client & Horse Management App](https://shoein.app/farrier-client-management-app/)
-- [Best Farrier App for Solo Farriers](https://shoein.app/best-farrier-app-for-solo-farriers/)
+- [Best Farrier App in 2026: 6 Apps and Prices](https://shoein.app/best-farrier-app/): Six farrier apps compared on price, phone support and features, with who each one suits. Written by the maker of one of them, and it says so.
+- [Best Free Farrier App: What Free Gets You](https://shoein.app/best-free-farrier-app/): No farrier app does everything for free. What you can run on free tools, how long each trial lasts, and when paying a few dollars a month makes sense.
+- [Farrier Client Management App: What to Track](https://shoein.app/farrier-client-management-app/): What a farrier client management app should track for each client and horse, how to move from paper in a week, and how to keep client data safe.
+- [Shoein' vs FarrierIQ: Price and Features](https://shoein.app/shoein-vs-farrieriq/): Shoein' vs FarrierIQ compared on price, routes, reminders, offline use and AI, using each company's own pages as of December 2026.
 
-## Farrier guides
+## Running a farrier business
 
-- [How Much Do Farriers Charge?](https://shoein.app/how-much-do-farriers-charge/)
-- [How Often Should a Horse Be Shod or Trimmed?](https://shoein.app/how-often-should-a-horse-be-shod-or-trimmed/)
-- [How to Start a Farrier Business](https://shoein.app/how-to-start-a-farrier-business/)
-- [Farrier Scheduling & Route Planning](https://shoein.app/farrier-scheduling-and-route-planning/)
-- [Know Your Numbers Before You Raise Your Rates](https://shoein.app/raising-your-farrier-rates/)
-- [Farrier Record-Keeping](https://shoein.app/farrier-record-keeping/)
+- [Farrier Driving Costs: What a Mile Really Costs](https://shoein.app/farrier-fuel-and-driving-costs/): What a mile costs a farrier in 2026, how unpaid drive time cuts your hourly rate, and a worked example you can copy with your own numbers.
+- [Farrier New Client Checklist: What to Ask](https://shoein.app/farrier-new-client-checklist/): A checklist of what farriers should ask a new client before the first visit, with a message to copy, warning signs, and notes to take on the day.
+- [Farrier Record Keeping: What to Track, Why](https://shoein.app/farrier-record-keeping/): The income, expense, mileage and hoof records a farrier should keep, what the IRS expects, and a weekly routine that takes about 20 minutes.
+- [Farrier Scheduling and Route Planning Guide](https://shoein.app/farrier-scheduling-and-route-planning/): How to schedule a farrier book by due date and area, order the day's barns into one drive, and handle no-shows, late days and new clients.
+- [How Much Do Farriers Charge? 2026 Prices](https://shoein.app/how-much-do-farriers-charge/): Farriers charge about $61 for a trim and $184 for four keg shoes on average in 2026. Regional ranges, what costs extra, and how farriers set prices.
+- [How to Become a Farrier: School to First Horse](https://shoein.app/how-to-become-a-farrier/): How to become a farrier in the US: school length, apprenticeship, certification levels, licensing rules and what the work is like day to day.
+- [How to Start a Farrier Business: Step by Step](https://shoein.app/how-to-start-a-farrier-business/): Set up a farrier business in the right order: training, registration, insurance, truck, prices and first clients, with 2026 price benchmarks.
+- [How to Raise Your Farrier Rates in 2027](https://shoein.app/raising-your-farrier-rates/): How to raise farrier rates without losing good clients: work out your number, choose the increase, and copy a short message that gives fair notice.
+
+## Hoof care and shoeing
+
+- [Barefoot vs Shod: Which Is Right for Your Horse?](https://shoein.app/barefoot-trimming-vs-shoeing/): Should your horse be barefoot or shod? How wear, ground, work and hoof quality decide it, what each costs a year, and how to go without shoes safely.
+- [Essential Farrier Tools: What Each One Does](https://shoein.app/essential-farrier-tools/): The farrier tool list in the order you use it, what to buy first and what can wait, plus how to look after nippers, knives and rasps.
+- [Hot Shoeing vs Cold Shoeing: The Difference](https://shoein.app/hot-shoeing-vs-cold-shoeing/): Hot shoeing heats the shoe to shape and seat it. Cold shoeing shapes it at room temperature. How each works, what research says, and which to ask for.
+- [How Often Should a Horse Be Shod or Trimmed?](https://shoein.app/how-often-should-a-horse-be-shod-or-trimmed/): Most horses need the farrier every 6 to 8 weeks, and some can go 10 to 12. What university extension services advise, and what changes the timing.
+- [9 Signs Your Horse Needs the Farrier Now](https://shoein.app/signs-your-horse-needs-a-farrier/): Flares, risen clinches, a clicking shoe or a longer toe: nine signs your horse needs the farrier, which ones are urgent, and what to do until help arrives.
+- [Types of Horseshoes and What They're For](https://shoein.app/types-of-horseshoes/): Keg, rim, aluminum, bar, sliding and glue-on horseshoes explained: what each type does, which horses wear it, and the trade-offs to ask about.
+
+## About
+
+- [All guides](https://shoein.app/guides/)
+- [Kyler Davis](https://shoein.app/author/kyler-davis/): who makes Shoein' and how the guides are written
 
 ## Legal
 

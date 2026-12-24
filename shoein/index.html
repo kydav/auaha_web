@@ -12,10 +12,10 @@
   <meta name="apple-itunes-app" content="app-id=6799500214" />
   <title>Shoein' — Client &amp; Horse Management for Farriers</title>
   <meta name="description"
-    content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage — and it works with no signal. 14-day free trial." />
+    content="Shoein' is the farrier app for iPhone and Android: clients, horses, due reminders, routes, hoof photos and invoices. Works with no signal. 14-day free trial." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Shoein' — Client &amp; Horse Management for Farriers" />
-  <meta property="og:description" content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage. Works with no signal. 14-day free trial." />
+  <meta property="og:description" content="Shoein' is the farrier app for iPhone and Android: clients, horses, due reminders, routes, hoof photos and invoices. Works with no signal. 14-day free trial." />
   <meta property="og:url" content="https://shoein.app/" />
   <meta property="og:site_name" content="Shoein'" />
   <meta property="og:image" content="https://shoein.app/icons/shoein-shots/share.png" />
@@ -24,8 +24,71 @@
   <meta property="og:image:alt" content="Shoein': client and horse management for working farriers" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Shoein' — Client &amp; Horse Management for Farriers" />
-  <meta name="twitter:description" content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage. Works with no signal. 14-day free trial." />
+  <meta name="twitter:description" content="Shoein' is the farrier app for iPhone and Android: clients, horses, due reminders, routes, hoof photos and invoices. Works with no signal. 14-day free trial." />
   <meta name="twitter:image" content="https://shoein.app/icons/shoein-shots/share.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://shoein.app/#organization",
+      "name": "Shoein'",
+      "url": "https://shoein.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://shoein.app/icons/shoein-favicon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "hello@auaha.app",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Auaha App Development LLC",
+        "url": "https://auaha.app/"
+      },
+      "sameAs": [
+        "https://apps.apple.com/us/app/shoein/id6799500214",
+        "https://play.google.com/store/apps/details?id=app.auaha.shoein",
+        "https://auaha.app/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://shoein.app/#website",
+      "name": "Shoein'",
+      "url": "https://shoein.app/",
+      "publisher": {
+        "@id": "https://shoein.app/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Shoein'",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "iOS, Android",
+      "url": "https://shoein.app/",
+      "publisher": {
+        "@id": "https://shoein.app/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Monthly",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Annual",
+          "price": "49.99",
+          "priceCurrency": "USD"
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -206,21 +269,21 @@
       <li class="wide"><a href="#features">Features</a></li>
       <li class="wide"><a href="#how-it-works">How It Works</a></li>
       <li><a href="/pricing/">Pricing</a></li>
-      <li><a href="#guides">Guides</a></li>
+      <li><a href="/guides/">Guides</a></li>
       <li class="wide"><a href="/support/">Support</a></li>
     </ul>
   </nav>
 
   <section class="hero">
     <div class="hero-inner">
-      <img src="/icons/shoein.png" alt="Shoein' app icon" class="app-mark" />
+      <img src="/icons/shoein-mark.webp" width="92" height="92" alt="Shoein' app icon" class="app-mark" />
       <div class="badge">Built for farriers</div>
       <h1>Every client, every horse,<br /><span>every cycle.</span></h1>
       <p>Shoein' runs your farrier business from your pocket — who's due, today's barns ordered into one drive, visits logged on the spot, and invoices sent before you're back in the truck.</p>
 
       <div class="store-buttons">
-        <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" style="height:48px;width:auto;display:block" /></a>
-        <a href="https://play.google.com/store/apps/details?id=app.auaha.shoein" class="store-badge"><img src="/icons/google-play-badge.svg" alt="Get it on Google Play" style="height:48px;width:auto;display:block" /></a>
+        <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" style="height:48px;width:auto;display:block" /></a>
+        <a href="https://play.google.com/store/apps/details?id=app.auaha.shoein" class="store-badge"><img src="/icons/google-play-badge.svg" alt="Get it on Google Play" width="162" height="48" style="height:48px;width:auto;display:block" /></a>
       </div>
       <p class="hero-note">14-day free trial &nbsp;·&nbsp; Works with no signal &nbsp;·&nbsp; No ads &nbsp;·&nbsp; Your book stays private</p>
     </div>
@@ -239,7 +302,7 @@
         </ul>
         <a class="text-link" href="/farrier-scheduling-and-route-planning/">How to plan a farrier route →</a>
       </div>
-      <img class="shot" src="/icons/shoein-shots/route.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Plan route screen: three numbered stops, the distance and an Open in Google Maps button" />
+      <img class="shot" src="/icons/shoein-shots/route.webp" width="560" height="1150" loading="lazy" alt="Shoein' Plan route screen: three numbered stops, the distance and an Open in Google Maps button" />
     </div>
   </section>
 
@@ -250,7 +313,7 @@
       <p class="section-sub">Stop digging through texts, notebooks, and spreadsheets. Shoein' covers your book, your day, and getting paid.</p>
 
       <div class="job">
-        <img class="shot" src="/icons/shoein-shots/due.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Today screen: a 10:00 AM appointment and a horse due in 14 days, with call, text, directions and Log visit buttons" />
+        <img class="shot" src="/icons/shoein-shots/due.webp" width="560" height="1150" loading="lazy" alt="Shoein' Today screen: a 10:00 AM appointment and a horse due in 14 days, with call, text, directions and Log visit buttons" />
         <div>
           <h3>Know who's due</h3>
           <p class="job-sub">Your whole book, and who needs you next.</p>
@@ -264,7 +327,7 @@
         </div>
       </div>
       <div class="job flip">
-        <img class="shot" src="/icons/shoein-shots/day.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Schedule screen: a month calendar with a 2:00 PM appointment below it" />
+        <img class="shot" src="/icons/shoein-shots/day.webp" width="560" height="1150" loading="lazy" alt="Shoein' Schedule screen: a month calendar with a 2:00 PM appointment below it" />
         <div>
           <h3>Run the day</h3>
           <p class="job-sub">From the first barn to the last.</p>
@@ -278,7 +341,7 @@
         </div>
       </div>
       <div class="job">
-        <img class="shot low" src="/icons/shoein-shots/visit.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Log visit sheet: work type, cost, a paid switch, notes and photos" />
+        <img class="shot low" src="/icons/shoein-shots/visit.webp" width="560" height="1150" loading="lazy" alt="Shoein' Log visit sheet: work type, cost, a paid switch, notes and photos" />
         <div>
           <h3>Get paid</h3>
           <p class="job-sub">Bill it before you leave the driveway.</p>
@@ -332,8 +395,8 @@
         <p class="price-note">Save ~40% with annual ($49.99 vs $83.88). <a href="/pricing/">See pricing</a></p>
 
         <div class="store-buttons">
-          <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" style="height:48px;width:auto;display:block" /></a>
-          <a href="https://play.google.com/store/apps/details?id=app.auaha.shoein" class="store-badge"><img src="/icons/google-play-badge.svg" alt="Get it on Google Play" style="height:48px;width:auto;display:block" /></a>
+          <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" style="height:48px;width:auto;display:block" /></a>
+          <a href="https://play.google.com/store/apps/details?id=app.auaha.shoein" class="store-badge"><img src="/icons/google-play-badge.svg" alt="Get it on Google Play" width="162" height="48" style="height:48px;width:auto;display:block" /></a>
         </div>
       </div>
     </div>
@@ -357,6 +420,7 @@
           <p>Your clients and horses are visible only to you, under your own account. We never sell them or share them for advertising, there are no ads, and you can export your book or delete your account any time.</p>
         </details>
       </div>
+      <p class="guides-more">More questions? See the <a href="/support/">support page</a>.</p>
     </div>
   </section>
 
@@ -366,15 +430,16 @@
       <h2>Run a Better Farrier Business</h2>
       <p class="section-sub">Free, practical guides on pricing, scheduling, record-keeping and the trade.</p>
       <ul class="guide-links">
-        <li><a href="/how-much-do-farriers-charge/">How Much Do Farriers Charge?</a></li>
-        <li><a href="/how-often-should-a-horse-be-shod-or-trimmed/">How Often Should a Horse Be Shod or Trimmed?</a></li>
-        <li><a href="/how-to-start-a-farrier-business/">How to Start a Farrier Business</a></li>
-        <li><a href="/farrier-scheduling-and-route-planning/">Farrier Scheduling &amp; Route Planning</a></li>
-        <li><a href="/raising-your-farrier-rates/">Know Your Numbers Before You Raise Your Rates</a></li>
-        <li><a href="/farrier-record-keeping/">Record-Keeping That Protects Your Profit</a></li>
-        <li><a href="/best-farrier-app/">Best Farrier App: How to Choose</a></li>
+        <li><a href="/how-much-do-farriers-charge/">How much do farriers charge in 2026?</a></li>
+        <li><a href="/how-often-should-a-horse-be-shod-or-trimmed/">How often should a horse be shod or trimmed?</a></li>
+        <li><a href="/farrier-fuel-and-driving-costs/">What a mile really costs a farrier</a></li>
+        <li><a href="/farrier-scheduling-and-route-planning/">Scheduling and route planning</a></li>
+        <li><a href="/raising-your-farrier-rates/">How to raise your rates</a></li>
+        <li><a href="/farrier-record-keeping/">Record keeping that protects your profit</a></li>
+        <li><a href="/best-farrier-app/">Six farrier apps compared</a></li>
         <li><a href="/shoein-vs-farrieriq/">Shoein' vs FarrierIQ</a></li>
       </ul>
+      <p class="guides-more"><a href="/guides/">See all the guides →</a></p>
     </div>
   </section>
 
