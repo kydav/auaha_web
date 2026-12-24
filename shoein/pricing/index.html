@@ -16,11 +16,11 @@
   <meta property="og:description" content="14 days free with no card, then $6.99 a month or $49.99 a year. Save about 40% with annual." />
   <meta property="og:url" content="https://shoein.app/pricing/" />
   <meta property="og:site_name" content="Shoein'" />
-  <meta property="og:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://shoein.app/icons/shoein-shots/share.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Pricing — Shoein' Farrier App" />
   <meta name="twitter:description" content="14 days free with no card, then $6.99 a month or $49.99 a year. Save about 40% with annual." />
-  <meta name="twitter:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
+  <meta name="twitter:image" content="https://shoein.app/icons/shoein-shots/share.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,7 +61,8 @@
     .price small { font-size: 1rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
     .plan-note { color: var(--muted); font-size: 0.92rem; margin-top: 0.5rem; }
     .plan-note strong { color: var(--accent2); }
-    .anchor { color: var(--accent2); font-weight: 600; margin: 1.5rem 0 3rem; }
+    .anchor { color: var(--accent2); font-weight: 600; margin: 1.5rem 0; }
+    .store-buttons.top { margin-bottom: 3rem; }
     .includes { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; text-align: left; margin-bottom: 3rem; }
     .includes h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem; }
     .includes ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.5rem 1.5rem; }
@@ -75,6 +76,19 @@
     footer { border-top: 1px solid var(--border); padding: 2rem 1.5rem; text-align: center; color: var(--muted); font-size: 0.875rem; }
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      nav { padding: 0.5rem 1.25rem; }
+      .nav-links { gap: 0.25rem; }
+      .nav-links a { padding: 0.7rem 0.6rem; font-size: 0.95rem; }
+      main { padding: 1.5rem 1.25rem 3.5rem; }
+      h1 { font-size: 1.75rem; line-height: 1.2; }
+      .subtitle { font-size: 1rem; margin-bottom: 1.5rem; }
+      .plans { gap: 1rem; margin-bottom: 1rem; }
+      .plan { padding: 1.1rem 1.25rem; }
+      .price { font-size: 2.1rem; line-height: 1.2; }
+      .anchor { margin: 1rem 0; }
+      footer a { display: inline-block; padding: 0.45rem 0; }
+    }
   </style>
   <!-- HeyCatch analytics (pageviews and clicks are automatic) -->
   <script type="module">
@@ -115,6 +129,10 @@
       </div>
     </div>
     <p class="anchor">Less than one set of shoes pays for the whole year.</p>
+    <div class="store-buttons top">
+      <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" style="height:48px;width:auto;display:block" /></a>
+      <a href="https://play.google.com/store/apps/details?id=app.auaha.shoein" class="store-badge"><img src="/icons/google-play-badge.svg" alt="Get it on Google Play" style="height:48px;width:auto;display:block" /></a>
+    </div>
 
     <div class="includes">
       <h2>Both plans include</h2>

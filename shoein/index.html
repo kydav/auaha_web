@@ -18,11 +18,14 @@
   <meta property="og:description" content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage. Works with no signal. 14-day free trial." />
   <meta property="og:url" content="https://shoein.app/" />
   <meta property="og:site_name" content="Shoein'" />
-  <meta property="og:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://shoein.app/icons/shoein-shots/share.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:image:alt" content="Shoein': client and horse management for working farriers" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Shoein' — Client &amp; Horse Management for Farriers" />
   <meta name="twitter:description" content="Shoein' is the farrier app for iPhone and Android: clients and horses, due reminders, scheduling, route planning, visit logging with hoof photos, invoices, earnings and mileage. Works with no signal. 14-day free trial." />
-  <meta name="twitter:image" content="https://shoein.app/icons/shoein-favicon-512.png" />
+  <meta name="twitter:image" content="https://shoein.app/icons/shoein-shots/share.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -95,18 +98,32 @@
     .store-btn-text { text-align: left; line-height: 1.2; }
     .store-btn-sub { font-size: 0.7rem; color: var(--muted); display: block; }
     .store-btn-name { font-size: 1rem; font-weight: 700; display: block; }
-    .hero-note { font-size: 0.82rem; color: var(--muted); margin-top: 0.5rem; }
+    .hero p.hero-note { font-size: 0.82rem; margin: 0.5rem auto 0; }
     #features { padding: 5rem 1.5rem; }
     .container { max-width: 1100px; margin: 0 auto; }
     .section-label { text-align: center; color: var(--accent); font-size: 0.82rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.75rem; }
     h2 { text-align: center; font-size: clamp(1.7rem, 3.5vw, 2.4rem); font-weight: 800; letter-spacing: -0.5px; margin-bottom: 1rem; }
     .section-sub { text-align: center; color: var(--muted); font-size: 1.05rem; max-width: 520px; margin: 0 auto 3.5rem; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 2rem; transition: border-color 0.2s, transform 0.2s; }
-    .card:hover { border-color: var(--accent); transform: translateY(-3px); }
-    .card-icon { font-size: 2rem; margin-bottom: 1rem; }
-    .card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
-    .card p { color: var(--muted); font-size: 0.95rem; }
+    #route { background: var(--surface); padding: 5rem 1.5rem; }
+    .split { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 3.5rem; align-items: center; max-width: 960px; margin: 0 auto; }
+    .split .section-label, .split h2 { text-align: left; }
+    .split .lead { color: var(--muted); font-size: 1.08rem; margin-bottom: 1.5rem; }
+    .shot { display: block; width: 100%; max-width: 270px; height: auto; border-radius: 24px; border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    .ticks { list-style: none; display: grid; gap: 0.8rem; }
+    .ticks li { position: relative; padding-left: 1.8rem; color: var(--muted); }
+    .ticks li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+    .ticks b { color: var(--text); }
+    .text-link { display: inline-block; margin-top: 1.25rem; padding: 0.4rem 0; color: var(--accent); text-decoration: none; font-weight: 600; }
+    .job { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 3.5rem; align-items: center; max-width: 960px; margin: 0 auto; padding: 3rem 0; border-top: 1px solid var(--border); }
+    .job.flip { grid-template-columns: minmax(0, 1fr) 250px; }
+    .job.flip .shot { order: 2; }
+    .job h3 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.5px; line-height: 1.2; }
+    .job-sub { color: var(--accent2); margin: 0.35rem 0 1.5rem; }
+    .job-list { list-style: none; display: grid; gap: 1.15rem; }
+    .job-list li { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0.75rem; }
+    .job-list span { font-size: 1.35rem; line-height: 1.3; }
+    .job-list b { display: block; }
+    .job-list p { color: var(--muted); font-size: 0.95rem; }
     #how-it-works { background: var(--surface); padding: 5rem 1.5rem; }
     .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; max-width: 900px; margin: 0 auto; }
     .step { text-align: center; padding: 1.5rem; }
@@ -146,7 +163,27 @@
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
     @media (max-width: 600px) {
-      .nav-links { display: none; }
+      nav { padding: 0.6rem 1.25rem; }
+      .nav-links { gap: 0.25rem; }
+      .nav-links .wide { display: none; }
+      .nav-links a { display: block; padding: 0.7rem 0.75rem; font-size: 0.95rem; }
+      .hero { min-height: 0; padding: 6.5rem 1.25rem 3rem; }
+      h1 { font-size: clamp(1.5rem, 7.8vw, 2.2rem); }
+      .app-mark { width: 72px; height: 72px; border-radius: 17px; margin-bottom: 1rem; }
+      .hero p { font-size: 1.05rem; margin-bottom: 1.75rem; }
+      .hero p.hero-note { font-size: 0.85rem; margin-bottom: 0; }
+      #features, #how-it-works, #download, #route { padding: 3.5rem 1.25rem; }
+      #faq { padding: 0 1.25rem 3.5rem; }
+      .section-sub { margin-bottom: 2rem; }
+      .download-card { padding: 2.5rem 1.25rem; }
+      footer a { display: inline-block; padding: 0.45rem 0; }
+    }
+    @media (max-width: 760px) {
+      .split, .job, .job.flip { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+      .job { padding: 2.5rem 0; }
+      .job.flip .shot { order: 0; }
+      .job .shot, .split .shot { max-width: 250px; height: 300px; object-fit: cover; object-position: top; margin: 0 auto; }
+      .job .shot.low { object-position: bottom; }
     }
   </style>
   <!-- HeyCatch analytics (pageviews and clicks are automatic) -->
@@ -166,11 +203,11 @@
   <nav>
     <a href="/" class="logo">Shoein<span>'</span></a>
     <ul class="nav-links">
-      <li><a href="#features">Features</a></li>
-      <li><a href="#how-it-works">How It Works</a></li>
+      <li class="wide"><a href="#features">Features</a></li>
+      <li class="wide"><a href="#how-it-works">How It Works</a></li>
       <li><a href="/pricing/">Pricing</a></li>
       <li><a href="#guides">Guides</a></li>
-      <li><a href="/support/">Support</a></li>
+      <li class="wide"><a href="/support/">Support</a></li>
     </ul>
   </nav>
 
@@ -179,7 +216,7 @@
       <img src="/icons/shoein.png" alt="Shoein' app icon" class="app-mark" />
       <div class="badge">Built for farriers</div>
       <h1>Every client, every horse,<br /><span>every cycle.</span></h1>
-      <p>Shoein' runs your farrier business from your pocket — who's due, today's route, visits logged at the barn, and invoices sent before you're back in the truck.</p>
+      <p>Shoein' runs your farrier business from your pocket — who's due, today's barns ordered into one drive, visits logged on the spot, and invoices sent before you're back in the truck.</p>
 
       <div class="store-buttons">
         <a href="https://apps.apple.com/us/app/shoein/id6799500214" class="store-badge"><img src="/icons/app-store-badge.svg" alt="Download on the App Store" style="height:48px;width:auto;display:block" /></a>
@@ -189,82 +226,68 @@
     </div>
   </section>
 
+  <section id="route">
+    <div class="split">
+      <div>
+        <p class="section-label">Route Planning</p>
+        <h2>Order the Whole Day's Barns Into One Drive</h2>
+        <p class="lead">Less windshield time, more horses. Pick who you're seeing and Shoein' works out the order.</p>
+        <ul class="ticks">
+          <li><b>Pick your stops.</b> Any clients with an address on file.</li>
+          <li><b>Get the order.</b> Numbered from where you are, with a distance estimate.</li>
+          <li><b>Drive it.</b> Open the full route in Google Maps for turn-by-turn.</li>
+        </ul>
+        <a class="text-link" href="/farrier-scheduling-and-route-planning/">How to plan a farrier route →</a>
+      </div>
+      <img class="shot" src="/icons/shoein-shots/route.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Plan route screen: three numbered stops, the distance and an Open in Google Maps button" />
+    </div>
+  </section>
+
   <section id="features">
     <div class="container">
       <p class="section-label">Why Shoein'</p>
       <h2>Everything Between the Call and the Payment</h2>
       <p class="section-sub">Stop digging through texts, notebooks, and spreadsheets. Shoein' covers your book, your day, and getting paid.</p>
 
-      <div class="grid-3">
-        <div class="card">
-          <div class="card-icon">📇</div>
-          <h3>Client Book</h3>
-          <p>Every client with phone, email, address, and notes — searchable, importable from your contacts or a spreadsheet.</p>
+      <div class="job">
+        <img class="shot" src="/icons/shoein-shots/due.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Today screen: a 10:00 AM appointment and a horse due in 14 days, with call, text, directions and Log visit buttons" />
+        <div>
+          <h3>Know who's due</h3>
+          <p class="job-sub">Your whole book, and who needs you next.</p>
+          <ul class="job-list">
+            <li><span aria-hidden="true">📇</span><div><b>Client Book</b><p>Every client with phone, email, address, and notes — searchable, importable from your contacts or a spreadsheet.</p></div></li>
+            <li><span aria-hidden="true">🐴</span><div><b>Every Horse</b><p>Each horse under its owner, with breed, photo, usual work and price, and its own trim or shoe interval.</p></div></li>
+            <li><span aria-hidden="true">⏱️</span><div><b>Due Reminders</b><p>Due badges and a daily due list show who's overdue or coming up, and a reminder tells you when a horse is due.</p></div></li>
+            <li><span aria-hidden="true">📸</span><div><b>Visit History &amp; Hoof Photos</b><p>Log each visit with the work done, cost, notes, and hoof photos, and see every horse's full history.</p></div></li>
+            <li><span aria-hidden="true">🔒</span><div><b>Private &amp; Secure</b><p>Your book is encrypted in transit and stored securely with Google Firebase. Export it any time. No ads, ever.</p></div></li>
+          </ul>
         </div>
-        <div class="card">
-          <div class="card-icon">🐴</div>
-          <h3>Every Horse</h3>
-          <p>Each horse under its owner, with breed, photo, usual work and price, and its own trim or shoe interval.</p>
+      </div>
+      <div class="job flip">
+        <img class="shot" src="/icons/shoein-shots/day.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Schedule screen: a month calendar with a 2:00 PM appointment below it" />
+        <div>
+          <h3>Run the day</h3>
+          <p class="job-sub">From the first barn to the last.</p>
+          <ul class="job-list">
+            <li><span aria-hidden="true">📅</span><div><b>Calendar &amp; Scheduling</b><p>Book appointments on a day calendar, drag to reschedule, add them to your phone's calendar, and get a nudge to text the client.</p></div></li>
+            <li><span aria-hidden="true">🧭</span><div><b>Smart Routing</b><p>Pick today's stops and Shoein' orders them into the shortest drive from where you are, then opens the route in Maps.</p></div></li>
+            <li><span aria-hidden="true">🗺️</span><div><b>Map of Your Clients</b><p>Every client with an address drops a pin on the map, with satellite and outdoors views for finding the barn.</p></div></li>
+            <li><span aria-hidden="true">✅</span><div><b>Log a Whole Barn at Once</b><p>Several horses at one stop? Tick them, confirm the work and price for each, and save every visit in one go.</p></div></li>
+            <li><span aria-hidden="true">📶</span><div><b>Works With No Signal</b><p>Log visits and take photos at barns with no service. Everything syncs when you're back in range.</p></div></li>
+          </ul>
         </div>
-        <div class="card">
-          <div class="card-icon">⏱️</div>
-          <h3>Due Reminders</h3>
-          <p>Due badges and a daily due list show who's overdue or coming up, and a reminder tells you when a horse is due.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">📅</div>
-          <h3>Calendar &amp; Scheduling</h3>
-          <p>Book appointments on a day calendar, drag to reschedule, add them to your phone's calendar, and get a nudge to text the client.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🧭</div>
-          <h3>Smart Routing</h3>
-          <p>Pick today's stops and Shoein' orders them into the shortest drive from where you are, then opens the route in Maps.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🗺️</div>
-          <h3>Map of Your Clients</h3>
-          <p>Every client with an address drops a pin on the map, with satellite and outdoors views for finding the barn.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">✅</div>
-          <h3>Log a Whole Barn at Once</h3>
-          <p>Several horses at one stop? Tick them, confirm the work and price for each, and save every visit in one go.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">📸</div>
-          <h3>Visit History &amp; Hoof Photos</h3>
-          <p>Log each visit with the work done, cost, notes, and hoof photos, and see every horse's full history.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🧾</div>
-          <h3>Invoices</h3>
-          <p>Turn unpaid visits into a PDF invoice and email or text it with your Venmo, Cash App, Zelle, PayPal, or payment link included. Mark it paid in a tap.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">💵</div>
-          <h3>Earnings</h3>
-          <p>This month, this year, and what's still owed — with a six-month chart and a list of who owes you.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🚚</div>
-          <h3>Mileage Log</h3>
-          <p>Log drives from your route or your odometer and export them for tax time.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">💬</div>
-          <h3>One-Tap Contact &amp; Ready-Made Texts</h3>
-          <p>Call, get directions, or send a ready-made text — on my way, running late, due for a trim, payment reminder.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">📶</div>
-          <h3>Works With No Signal</h3>
-          <p>Log visits and take photos at barns with no service. Everything syncs when you're back in range.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🔒</div>
-          <h3>Private &amp; Secure</h3>
-          <p>Your book is encrypted in transit and stored securely with Google Firebase. Export it any time. No ads, ever.</p>
+      </div>
+      <div class="job">
+        <img class="shot low" src="/icons/shoein-shots/visit.jpg" width="560" height="1150" loading="lazy" alt="Shoein' Log visit sheet: work type, cost, a paid switch, notes and photos" />
+        <div>
+          <h3>Get paid</h3>
+          <p class="job-sub">Bill it before you leave the driveway.</p>
+          <ul class="job-list">
+            <li><span aria-hidden="true">🧾</span><div><b>Invoices</b><p>Turn unpaid visits into a PDF invoice and email or text it with your Venmo, Cash App, Zelle, PayPal, or payment link included. Mark it paid in a tap.</p></div></li>
+            <li><span aria-hidden="true">💵</span><div><b>Earnings</b><p>This month, this year, and what's still owed — with a six-month chart and a list of who owes you.</p></div></li>
+            <li><span aria-hidden="true">🚚</span><div><b>Mileage Log</b><p>Log drives from your route or your odometer and export them for tax time.</p></div></li>
+            <li><span aria-hidden="true">💬</span><div><b>One-Tap Contact &amp; Ready-Made Texts</b><p>Call, get directions, or send a ready-made text — on my way, running late, due for a trim, payment reminder.</p></div></li>
+          </ul>
         </div>
       </div>
     </div>
