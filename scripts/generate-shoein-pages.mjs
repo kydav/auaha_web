@@ -471,7 +471,7 @@ const STATIC_PAGES = {
   "support/": "2026-12-24",
   "author/kyler-davis/": newest,
   "delete-account/": "2026-12-24",
-  "privacy/": "2026-12-08",
+  "privacy/": "2026-12-31",
   "terms/": "2026-11-30",
 };
 const entries = [...Object.entries(STATIC_PAGES), ...guides.map((g) => [`${g.slug}/`, g.modified])];
