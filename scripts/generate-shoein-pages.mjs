@@ -468,11 +468,11 @@ const STATIC_PAGES = {
   "": "2026-12-24",
   "guides/": newest,
   "pricing/": "2026-12-24",
-  "support/": "2026-12-24",
+  "support/": "2026-12-31",
   "author/kyler-davis/": newest,
-  "delete-account/": "2026-12-24",
+  "delete-account/": "2026-12-31",
   "privacy/": "2026-12-31",
-  "terms/": "2026-11-30",
+  "terms/": "2026-12-31",
 };
 const entries = [...Object.entries(STATIC_PAGES), ...guides.map((g) => [`${g.slug}/`, g.modified])];
 writeFileSync(
