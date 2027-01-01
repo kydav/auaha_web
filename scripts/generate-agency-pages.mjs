@@ -495,7 +495,7 @@ const BANDS = [
 const PRICING_FAQ = [
   {
     q: "How much does it cost to build an app?",
-    a: `Honestly, it depends on scope — but the useful answer is a range, not a shrug. A focused MVP typically lands between $5,000 and $20,000. A full application with accounts, payments and a backend usually runs $25,000 to $60,000. Small, well-defined pieces of work start around $500. If your budget is below that, say so on a call and we'll tell you whether it's doable or what to cut.`,
+    a: `Honestly, it depends on scope — but the useful answer is a range, not a shrug. A focused MVP typically lands between $5,000 and $15,000. A full application with accounts, payments and a backend usually runs $25,000 to $60,000. Small, well-defined pieces of work start around $500. If your budget is below that, say so on a call and we'll tell you whether it's doable or what to cut.`,
   },
   {
     q: "Can I build an app for $5,000?",
