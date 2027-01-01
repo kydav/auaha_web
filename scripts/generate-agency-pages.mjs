@@ -128,8 +128,8 @@ const FOOTER = `
       <a href="/app-development/">App Development</a> &nbsp;·&nbsp;
       <a href="${BOOK}">Book a call</a> &nbsp;·&nbsp;
       <a href="mailto:${BIZ.email}">${esc(BIZ.email)}</a> &nbsp;·&nbsp;
-      <a href="/privacy/">Privacy</a> &nbsp;·&nbsp;
-      <a href="/terms/">Terms</a>
+      <a href="/contactphotos/privacy/">Privacy</a> &nbsp;·&nbsp;
+      <a href="/contactphotos/terms/">Terms</a>
     </p>
   </footer>`;
 

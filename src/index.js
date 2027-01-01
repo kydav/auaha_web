@@ -83,6 +83,15 @@ async function handle(request, env) {
       return Response.redirect(httpsUrl.toString(), 301);
     }
 
+    // ── Canonical host ──────────────────────────────────────────────────────
+    // One copy of each page: www → the bare domain.
+    if (host === "www.auaha.app") {
+      const bareUrl = new URL(url);
+      bareUrl.protocol = "https:";
+      bareUrl.hostname = "auaha.app";
+      return Response.redirect(bareUrl.toString(), 301);
+    }
+
     // ── Shoein' brand domain ────────────────────────────────────────────────
     // shoein.app serves the /shoein/* pages at its root. Shared assets
     // (icons, badges, favicons — anything with a file extension) come from the
